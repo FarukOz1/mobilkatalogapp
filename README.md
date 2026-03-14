@@ -22,6 +22,10 @@ Projeyi yerel ortamınızda çalıştırmak için aşağıdaki adımları takip 
    flutter pub get
    flutter run
 
-   | Ana Ekran | Ürün Detay | Sepet Sayfası |
-|-----------|------------|---------------|
-| ![Ana Ekran](screenshots/home.png) | ![Detay Sayfası](screenshots/detail.png) | ![Sepet Sayfası](screenshots/cart.png) |
+   ## Uygulama Ekran Görüntüleri
+
+<p align="center">
+  <img src="screenshots/home.png" width="200" alt="Ana Ekran" />
+  <img src="screenshots/detail.png" width="200" alt="Detay Sayfası" />
+  <img src="screenshots/cart.png" width="200" alt="Sepet Sayfası" />
+</p>
